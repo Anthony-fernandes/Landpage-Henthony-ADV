@@ -1,3 +1,12 @@
+// ===== WhatsApp =====
+// Os links já vêm prontos no HTML. Para trocar número ou mensagem, basta editar aqui
+// (só dígitos, com DDI 55 + DDD) — o script atualiza todos os botões.
+const WHATSAPP_NUMERO = '5583999310637';
+const WHATSAPP_MENSAGEM = 'Olá, Dr. Henthony! Vim pelo seu site e gostaria de agendar uma consulta.';
+
+const whatsappUrl = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(WHATSAPP_MENSAGEM)}`;
+document.querySelectorAll('a[href*="wa.me"]').forEach(a => { a.href = whatsappUrl; });
+
 document.getElementById('year').textContent = new Date().getFullYear();
 const header = document.querySelector('header');
 const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
