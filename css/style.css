@@ -93,6 +93,7 @@ section{padding:7rem 0}
 .area-num{font-family:var(--serif);font-size:2.4rem;color:var(--gold);opacity:.55;line-height:1}
 .area h3{font-size:1.5rem;margin:1rem 0 .6rem}
 .area p{font-size:.92rem;color:var(--muted)}
+.area:last-child:nth-child(3n+1){grid-column:2}
 
 /* Citação */
 /* Seção em preto puro (cor do fundo da foto), com corte seco marcado por linhas douradas */
@@ -181,6 +182,7 @@ body > footer{border-top:1px solid var(--line);background:#05080f;color:var(--mu
   .about-grid{grid-template-columns:1fr;gap:3.5rem}
   .about-photo{max-width:440px;margin:0 auto}
   .areas-grid{grid-template-columns:1fr 1fr}
+  .area:last-child:nth-child(3n+1){grid-column:auto}
   .contact-cards{grid-template-columns:1fr 1fr}
   .quote-grid{grid-template-columns:1fr;min-height:0}
   .quote{padding:3.5rem 0}
